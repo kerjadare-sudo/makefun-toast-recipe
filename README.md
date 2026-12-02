@@ -1,0 +1,7 @@
+[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) [![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/kerjadare-sudo/makefun-toast-recipe/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) [![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/kerjadare-sudo/makefun-toast-recipe/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+
+# Midnight Hot-Honey Peanut Toast
+
+Entry for make.fun bounty [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+
+`main.py` writes one original toast recipe to `/output/entry.txt`: one thick slice of sourdough, four ordinary pantry ingredients (salted butter, smooth peanut butter, honey, chilli flakes), warmed into runny hot honey and drizzled over the top. Quick, beginner-friendly, no special equipment. Deterministic — two runs produce byte-identical output.
